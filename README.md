@@ -62,8 +62,3 @@ hallo ! (˶ᵔ ᵕ ᵔ˶) my name is Kurapika !
 </table>
 
 </div>
-
----
-
-
-<img src="https://media.tenor.com/REPLACE.gif" width="100">
