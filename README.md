@@ -15,6 +15,8 @@
 
 <details>
 <summary><b>🔴 dni </b></summary>
+  
+---
 
 Basic DNI criteria
 
@@ -31,6 +33,8 @@ i dont have preferred triggers , but js ur limits and we're good !
 <details>
 <summary><b>⛓️ byf </b></summary>
 
+---
+
 pls call me Kurapika ! only my close friends gets to call me Max. (˶ᵔ ᵕ ᵔ˶)
 
 slow responses , always w2i when away!
@@ -41,6 +45,9 @@ slow responses , always w2i when away!
 
 <details>
 <summary><b>🩸 abtme</b></summary>
+
+---
+  
 hallo ! (˶ᵔ ᵕ ᵔ˶) my name is Kurapika ! 
 
   lvl.7teen , taken by my beautiful husband ! <a href="https://github.com/paradinknight">@paradinknight</a> ⸜(｡˃ ᵕ ˂ )⸝♡
