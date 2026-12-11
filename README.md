@@ -17,8 +17,11 @@
 <summary><b>🔴 dni </b></summary>
 
 Basic DNI criteria
+
 AI Enablers/Users
-some yumeshippers :<
+
+some yumeshippers 
+
 i dont have preferred triggers , but js ur limits and we're good !
 
 </details>
@@ -40,7 +43,8 @@ slow responses , always w2i when away!
 <summary><b>🩸 abtme</b></summary>
 hallo ! (˶ᵔ ᵕ ᵔ˶) my name is Kurapika ! 
 
-  lvl.7teen , taken by my beautiful husband ! @paradinknight ⸜(｡˃ ᵕ ˂ )⸝♡
+  lvl.7teen , taken by my beautiful husband ! <a href="https://github.com/paradinknight">@paradinknight</a> ⸜(｡˃ ᵕ ˂ )⸝♡
+<sub> together since jan.05.25.
 
   i am proudly gay , british/filipino !
 
